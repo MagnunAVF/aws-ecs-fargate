@@ -110,3 +110,9 @@ variable "cluster_spot_desired_size" {
   description = "The desired number of spot instances in the ECS cluster."
   type        = number
 }
+
+variable "capacity_providers" {
+  type        = list(string)
+  description = "The list of capacity providers that will be allowed in the fargate cluster"
+  default     = ["FARGATE", "FARGATE_SPOT"]
+}
